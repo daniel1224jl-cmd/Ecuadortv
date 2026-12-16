@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="1" group-title="Ecuador",Ecuavisa
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="2" group-title="Ecuador",Teleamazonas
+https://teleamazonas-live.cdn.vustreams.com/live/0fc97608-6057-4db8-9af7-102c21ac18af/live.isml/0fc97608-6057-4db8-9af7-102c21ac18af.m3u8
+#EXTINF:-1 tvg-chno="3" group-title="Ecuador",TC Televisión
+https://5c21f7ec1999d.streamlock.net/8054/8054/playlist.m3u8
+#EXTINF:-1 tvg-chno="4" group-title="Ecuador",Oromar TV
+https://streaming.oromartv.com/hls/oromartv_hi/index.m3u8
+#EXTINF:-1 tvg-chno="5" group-title="Ecuador",TC Televisión (respaldo)
+http://45.171.108.253:8888/TC/index.m3u8
